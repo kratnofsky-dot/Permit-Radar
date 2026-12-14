@@ -1,11 +1,26 @@
 {
   "meta": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "count": 6,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
   "rows": [
+    {
+      "rec": "RES-NEW-26-006538",
+      "date": "2026-12-13",
+      "addr": "1329 CHOYCE AV, CHARLOTTE NC 28217",
+      "zip": "28217",
+      "desc": "New construction at 1329 Choyce Ave Charlotte, NC of a detached, one-story Accessory Dwelling Unit (ADU) of approximately 1,000 heated square feet, including a covered front porch and front entry stoop. Foundation is a monolithic poured concrete slab-on-grade with perimeter insulation, 4\" compacted gravel base, and 6-mil poly vapor barrier. Exterior walls are wood-framed with engineered roof trusses at 24\" o.c. max. and a continuous ridge vent; exterior finish is horizontal siding over housewrap on all elevations. Interior layout includes 3 bedrooms, 2 full bathrooms, kitchen, dining area, living area, and hall. Scope includes new electrical, plumbing, and mechanical systems to serve the ADU. Structure designed to meet or exceed the 2018 NC Residential Code, per stamped plans by Residential Structures PC (License #3298).",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04RBK&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
     {
       "rec": "RES-NEW-26-006534",
       "date": "2026-12-11",
@@ -80,21 +95,6 @@
       "owner": "",
       "status": "Pending",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04R65&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006533",
-      "date": "2026-12-11",
-      "addr": "2510 OLD STEELE CREEK RD, CHARLOTTE NC 28208",
-      "zip": "28208",
-      "desc": "THIS IS A NEW CONSTRUCTION TOWNHOME PROJECT THAT WAS ERRONEOUSLY SUBMITTED AND PERMITTED AS A DUPLEX PROJECT (PERMIT# B4581440). THIS WILL BE 1 BUILDING WITH 2 UNITS. 2512 OLD STEEL CREEK RD (A&B) WILL BE CHANGED AND THIS PROJECT WILL HAVE 2 ADDRESSES. THIS PROCESS HAS BEGUN.",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Bond Amount Exceeded",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04R6J&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
