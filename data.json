@@ -1,11 +1,56 @@
 {
   "meta": {
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "count": 8,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
   "rows": [
+    {
+      "rec": "RES-NEW-26-006629",
+      "date": "2026-12-17",
+      "addr": "3912 LOVETT CR, CHARLOTTE NC 28210",
+      "zip": "28210",
+      "desc": "Construct a new garage",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "In Review - Waiting on Agency",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04TIY&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006630",
+      "date": "2026-12-17",
+      "addr": "9434 SENATOR ROYALL DR, CHARLOTTE NC 28262",
+      "zip": "28262",
+      "desc": "New construction for residential townhome building",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04TMR&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006631",
+      "date": "2026-12-17",
+      "addr": "9430 SENATOR ROYALL DR, CHARLOTTE NC 28262",
+      "zip": "28262",
+      "desc": "New construction for residential townhome building",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04TOA&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
     {
       "rec": "RES-NEW-26-006604",
       "date": "2026-12-16",
@@ -52,6 +97,21 @@
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04T30&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
+      "rec": "RES-NEW-26-006628",
+      "date": "2026-12-16",
+      "addr": "805 HOLLAND AV, CHARLOTTE NC 28206",
+      "zip": "28206",
+      "desc": "TH-Findlay Plan-805 Holland Avenue",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04TG4&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
       "rec": "RES-NEW-26-006610",
       "date": "2026-12-16",
       "addr": "2741 CHAMPAGNE COVE LN, CHARLOTTE NC 28211",
@@ -63,68 +123,8 @@
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Pending",
+      "status": "Inspection Phase",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04T3D&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006606",
-      "date": "2026-12-16",
-      "addr": "362 HUNTER LN, CHARLOTTE NC 28211",
-      "zip": "28211",
-      "desc": "Single Family 2 story house.",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04SY8&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006620",
-      "date": "2026-12-16",
-      "addr": "2749 CHAMPAGNE COVE LN, CHARLOTTE NC 28211",
-      "zip": "28211",
-      "desc": "NEW TOWNHOME. 3 STORY. 5 UNITS.",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04T84&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006619",
-      "date": "2026-12-16",
-      "addr": "5246 CLOUDBERRY WY, MECKLENBURG NC 28214",
-      "zip": "28214",
-      "desc": "New Th construction. Belmeade Grove Bldg 12 Lot s46-51. These do not require fire system work",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04T7R&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006623",
-      "date": "2026-12-16",
-      "addr": "8252 DISCOVERY LN, CHARLOTTE NC 28216",
-      "zip": "28216",
-      "desc": "New construction townhome, individually platted. TH's will be two stories with attached rear loading two car garage. TH's will all have 3 bedrooms, and 2.5 baths. Exterior will be composed of Hardi plank.",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04T9W&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
