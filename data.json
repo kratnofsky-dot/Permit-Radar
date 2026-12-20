@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-19",
-    "count": 7,
+    "updated": "2026-12-20",
+    "count": 6,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
@@ -95,21 +95,6 @@
       "owner": "",
       "status": "Pending",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04UFR&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006654",
-      "date": "2026-12-18",
-      "addr": "4112 HUSE DR, CHARLOTTE NC 28214",
-      "zip": "28214",
-      "desc": "NEW THREE UNIT TOWNHOME.",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04UFH&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
