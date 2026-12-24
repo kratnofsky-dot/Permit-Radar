@@ -1,11 +1,41 @@
 {
   "meta": {
-    "updated": "2026-12-23",
-    "count": 6,
+    "updated": "2026-12-24",
+    "count": 9,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
   "rows": [
+    {
+      "rec": "RES-NEW-26-006747",
+      "date": "2026-12-24",
+      "addr": "17112 GREEN HILL RD, MECKLENBURG NC 28278",
+      "zip": "17112",
+      "desc": "Build a single-family home",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WF8&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006739",
+      "date": "2026-12-23",
+      "addr": "5016 CARDINAL OAKS CT, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "MIL Bldg 22 Lot 81 New Construction-Single Family TH",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WDL&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
     {
       "rec": "RES-NEW-26-006716",
       "date": "2026-12-23",
@@ -22,11 +52,11 @@
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04VYQ&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006723",
+      "rec": "RES-NEW-26-006746",
       "date": "2026-12-23",
-      "addr": "5108 BLUEWOOD DR, CHARLOTTE NC 28213",
-      "zip": "28213",
-      "desc": "HUDSON WITH SCREENED IN PORCH MP Review for Hudson",
+      "addr": "5015 CARDINAL OAKS CT, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "Milhaven Bldg 18 lot 69 New Construction-Single Family TH",
       "builder": "",
       "lic": "",
       "applicant": "",
@@ -34,67 +64,82 @@
       "email": "",
       "owner": "",
       "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04W5S&agencyCode=MECKLENBURG&IsToShowInspection="
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WEO&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006718",
+      "rec": "RES-NEW-26-006742",
       "date": "2026-12-23",
-      "addr": "5001 BAYLOR DR, CHARLOTTE NC 28210",
-      "zip": "28210",
-      "desc": "New Construction Single Family Home 5 bedrooms 4 bath 2 Car Garage",
+      "addr": "5004 CARDINAL OAKS CT, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "MIL Bldg 22 Lot 84 New Construction-Single Family TH",
       "builder": "",
       "lic": "",
       "applicant": "",
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04W1X&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WE1&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006715",
+      "rec": "RES-NEW-26-006736",
       "date": "2026-12-23",
-      "addr": "13043 STOWE BRANCH RD, CHARLOTTE NC 28278",
-      "zip": "13043",
-      "desc": "New Construction - Residential 3 Unit Townhome",
+      "addr": "4239 BUTLER GROVE LN, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "MIL Bldg 7 Lot 24 New Construction-Single Family TH",
       "builder": "",
       "lic": "",
       "applicant": "",
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04VXW&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WCV&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006714",
+      "rec": "RES-NEW-26-006740",
       "date": "2026-12-23",
-      "addr": "13047 STOWE BRANCH RD, CHARLOTTE NC 28278",
-      "zip": "13047",
-      "desc": "New Construction - Residential 3 Unit Townhome",
+      "addr": "5012 CARDINAL OAKS CT, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "MIL Bldg 22 Lot 82 New Construction-Single Family TH",
       "builder": "",
       "lic": "",
       "applicant": "",
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04VX3&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WDQ&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006721",
+      "rec": "RES-NEW-26-006728",
       "date": "2026-12-23",
-      "addr": "7354 PURPLE MARTIN WY, MINT HILL NC 28227",
-      "zip": "28227",
-      "desc": "Courtyards at Quail Park Lot 22 - Promenade Ranch C - New construction single family home with 2679 SqFt",
+      "addr": "3933 COLEMAN DR, CHARLOTTE NC 28215",
+      "zip": "28215",
+      "desc": "SFR",
       "builder": "",
       "lic": "",
       "applicant": "",
-      "phone": "6708011376",
+      "phone": "",
       "email": "",
       "owner": "",
-      "status": "In Review - Waiting on Agency",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04W3Y&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04W8M&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006734",
+      "date": "2026-12-23",
+      "addr": "4208 BUTLER GROVE LN, CHARLOTTE NC 28269",
+      "zip": "28269",
+      "desc": "Milhaven Bldg 23 Lot 85 New Construction-Single Family TH",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WCG&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
