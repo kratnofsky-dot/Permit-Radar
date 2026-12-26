@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-12-25",
-    "count": 9,
+    "updated": "2026-12-26",
+    "count": 8,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
@@ -125,21 +125,6 @@
       "owner": "",
       "status": "Pending",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04W8M&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006734",
-      "date": "2026-12-23",
-      "addr": "4208 BUTLER GROVE LN, CHARLOTTE NC 28269",
-      "zip": "28269",
-      "desc": "Milhaven Bldg 23 Lot 85 New Construction-Single Family TH",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WCG&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
