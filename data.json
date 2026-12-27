@@ -1,11 +1,26 @@
 {
   "meta": {
-    "updated": "2026-12-26",
-    "count": 8,
+    "updated": "2026-12-27",
+    "count": 9,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
   "rows": [
+    {
+      "rec": "RES-NEW-26-006748",
+      "date": "2026-12-26",
+      "addr": "14532 BEATTIES FORD RD, HUNTERSVILLE NC 28078",
+      "zip": "14532",
+      "desc": "The structural engineer performed a full inspection on the original structure, which was deemed to be in good shape, so we will be utilizing as much of the original foundation and structure as possible, while also adding the addition to the rear of the home. We will also create an actual enclosed attached garage, rather than the \"carport\" that was there. When we purchased the home, the previous owner had already fully gutted the home, so we will be building and bringing everything up to current code. Because the home had been abandoned for several years before the previous owners, both Energy United and Piedmont NG had fully disconnected their utilities from the property. Energy United has already come out and prepped the property, and plan to run the new connect underground. Mecklenburg has already permitted and approved the new septic system for the new house plan, septic system installed and approved, so that is all complete.",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WH4&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
     {
       "rec": "RES-NEW-26-006747",
       "date": "2026-12-24",
