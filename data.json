@@ -1,32 +1,47 @@
 {
   "meta": {
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "count": 4,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
   },
   "rows": [
     {
-      "rec": "RES-NEW-26-006760",
-      "date": "2026-12-29",
-      "addr": "1130 WHISTLING DR, HUNTERSVILLE NC 28078",
-      "zip": "28078",
-      "desc": "New Sing Family Detached Dwelling",
+      "rec": "RES-NEW-26-006770",
+      "date": "2026-12-30",
+      "addr": "1210 HEATHWAY DR, CHARLOTTE NC 28213",
+      "zip": "28213",
+      "desc": "5R 0287 MERIDIAN WITH COVERED PORCH MP Review for Meridian",
       "builder": "",
       "lic": "",
       "applicant": "",
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04X4T&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "In Review - Waiting on Agency",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XHG&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006763",
-      "date": "2026-12-29",
-      "addr": "3124 EAGLE LANDING RD, MECKLENBURG NC 28216",
+      "rec": "RES-NEW-26-006774",
+      "date": "2026-12-30",
+      "addr": "6037 PRIMM WOODS WY, CHARLOTTE NC 28216",
       "zip": "28216",
-      "desc": "NEW CONSTRUCTION DUPLEX WITH ATTACHED GARAGE 3 BED 2.5 BATHROOM",
+      "desc": "EVERYGREEN ELEVATION K W/PATIO (not covered)",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "In Review - Waiting on Agency",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XOI&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006778",
+      "date": "2026-12-30",
+      "addr": "422 NORWOOD DR, CHARLOTTE NC 28208",
+      "zip": "28208",
+      "desc": "New, single family per unit townhome",
       "builder": "",
       "lic": "",
       "applicant": "",
@@ -34,37 +49,22 @@
       "email": "",
       "owner": "",
       "status": "Pending",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04X8H&agencyCode=MECKLENBURG&IsToShowInspection="
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XTK&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
-      "rec": "RES-NEW-26-006762",
-      "date": "2026-12-29",
-      "addr": "3120 EAGLE LANDING RD, MECKLENBURG NC 28216",
-      "zip": "28216",
-      "desc": "NEW CONSTRUCTION DUPLEX WITH ATTACHED GARAGE 3 BED 2.5 BATHROOM",
+      "rec": "RES-NEW-26-006775",
+      "date": "2026-12-30",
+      "addr": "119 S GREGG ST, CHARLOTTE NC 28208",
+      "zip": "28208",
+      "desc": "New Construction Single Family Home 4 Bedrooms 3.5 Bath 2 Car Garage",
       "builder": "",
       "lic": "",
       "applicant": "",
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Ready to Issue",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04X7U&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006757",
-      "date": "2026-12-28",
-      "addr": "5227 MACVITTIE LN, MECKLENBURG NC 28214",
-      "zip": "28214",
-      "desc": "POPLAR TOWNHOME 2 STORIES W 1 CAR INTEGRAL GARAGE",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04WSL&agencyCode=MECKLENBURG&IsToShowInspection="
+      "status": "Bond Amount Exceeded",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XP3&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
