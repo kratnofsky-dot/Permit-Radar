@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "count": 7,
     "rangeDays": 30,
     "source": "Mecklenburg County Accela — Permit & Inspections (Building), record type Residential New Construction Permit"
@@ -18,8 +18,38 @@
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Pending",
+      "status": "Inspection Phase",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y3V&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006785",
+      "date": "2026-12-31",
+      "addr": "521 INWOOD DR, CHARLOTTE NC 28209",
+      "zip": "28209",
+      "desc": "Construct a new two-story detached single-family residence at 521 Inwood Dr, Charlotte, NC 28209, with 3,914 sq. ft. of heated living area, five bedrooms, four full baths, and one half bath. The home includes a crawlspace foundation, an attached two-car garage, and covered front and rear porches. Work includes new electrical, plumbing, HVAC, and fuel gas systems, plus driveway construction, grading, and utility connections.",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Pending",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y78&agencyCode=MECKLENBURG&IsToShowInspection="
+    },
+    {
+      "rec": "RES-NEW-26-006784",
+      "date": "2026-12-31",
+      "addr": "9210 ANSLEY PARK PL, HUNTERSVILLE NC 28078",
+      "zip": "28078",
+      "desc": "Retaining wall in rear yard to level rear yard out.",
+      "builder": "",
+      "lic": "",
+      "applicant": "",
+      "phone": "",
+      "email": "",
+      "owner": "",
+      "status": "Closed - Withdrawn",
+      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y6T&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
       "rec": "RES-NEW-26-006781",
@@ -33,7 +63,7 @@
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Pending",
+      "status": "Inspection Phase",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y41&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
@@ -45,10 +75,10 @@
       "builder": "",
       "lic": "",
       "applicant": "",
-      "phone": "5013292750",
+      "phone": "",
       "email": "",
       "owner": "",
-      "status": "Pending",
+      "status": "Inspection Phase",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y46&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
@@ -63,7 +93,7 @@
       "phone": "",
       "email": "",
       "owner": "",
-      "status": "Pending",
+      "status": "Inspection Phase",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04Y4B&agencyCode=MECKLENBURG&IsToShowInspection="
     },
     {
@@ -80,36 +110,6 @@
       "owner": "",
       "status": "In Review - Waiting on Agency",
       "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XHG&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006774",
-      "date": "2026-12-30",
-      "addr": "6037 PRIMM WOODS WY, CHARLOTTE NC 28216",
-      "zip": "28216",
-      "desc": "EVERYGREEN ELEVATION K W/PATIO (not covered)",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "In Review - Waiting on Agency",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XOI&agencyCode=MECKLENBURG&IsToShowInspection="
-    },
-    {
-      "rec": "RES-NEW-26-006778",
-      "date": "2026-12-30",
-      "addr": "422 NORWOOD DR, CHARLOTTE NC 28208",
-      "zip": "28208",
-      "desc": "New, single family per unit townhome",
-      "builder": "",
-      "lic": "",
-      "applicant": "",
-      "phone": "",
-      "email": "",
-      "owner": "",
-      "status": "Inspection Phase",
-      "url": "https://aca-prod.accela.com/MECKLENBURG/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=REC26&capID2=00000&capID3=04XTK&agencyCode=MECKLENBURG&IsToShowInspection="
     }
   ]
 }
